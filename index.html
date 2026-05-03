@@ -1,0 +1,226 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LUXE Salon & Spa</title>
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">LUXE<span>SALON</span></div>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Where Elegance<br>Meets <span class="gold">Perfection</span></h1>
+        <p>Premium hair & beauty treatments in a serene luxury atmosphere</p>
+        <button class="btn-gold" id="bookHeroBtn">Book Appointment</button>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">Signature Services</h2>
+        <div class="services-grid fade-up">
+          <div class="service-card"><i class="fas fa-cut"></i>
+            <h3>Luxe Haircut</h3>
+            <p>Precision styling & finish</p>
+            <div class="price">$85+</div>
+          </div>
+          <div class="service-card"><i class="fas fa-beard"></i>
+            <h3>Royal Beard</h3>
+            <p>Hot towel & shaping</p>
+            <div class="price">$45</div>
+          </div>
+          <div class="service-card"><i class="fas fa-spa"></i>
+            <h3>Gold Facial</h3>
+            <p>Rejuvenating 24k mask</p>
+            <div class="price">$120</div>
+          </div>
+          <div class="service-card"><i class="fas fa-hot-tub"></i>
+            <h3>Luxury Spa</h3>
+            <p>Full body relaxation</p>
+            <div class="price">$180</div>
+          </div>
+          <div class="service-card"><i class="fas fa-palette"></i>
+            <h3>Color Expert</h3>
+            <p>Balayage & highlights</p>
+            <div class="price">$150+</div>
+          </div>
+          <div class="service-card"><i class="fas fa-fan"></i>
+            <h3>Editorial Styling</h3>
+            <p>Bridal & event hair</p>
+            <div class="price">$110</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Booking Form -->
+    <section id="appointment" style="background: #080808;">
+      <div class="container">
+        <h2 class="section-title">Reserve Your Moment</h2>
+        <div class="form-container fade-up">
+          <form id="bookingForm">
+            <div class="form-group"><input type="text" id="name" placeholder="Full Name" required></div>
+            <div class="form-group"><input type="tel" id="phone" placeholder="Phone Number" required></div>
+            <div class="form-group"><select id="serviceSelect" required>
+                <option value="">Select Service</option>
+                <option>Luxe Haircut</option>
+                <option>Royal Beard</option>
+                <option>Gold Facial</option>
+                <option>Luxury Spa</option>
+                <option>Color Expert</option>
+                <option>Editorial Styling</option>
+              </select></div>
+            <div class="form-group"><input type="date" id="date" required></div>
+            <div class="form-group"><input type="time" id="time" required></div>
+            <button type="submit" class="btn-gold" style="width:100%">Confirm Booking</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+      <div class="container">
+        <h2 class="section-title">Our Gallery</h2>
+        <div class="gallery-grid fade-up">
+          <div class="gallery-item"><img
+              src="https://images.pexels.com/photos/3998421/pexels-photo-3998421.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="hair styling"></div>
+          <div class="gallery-item"><img
+              src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="salon interior"></div>
+          <div class="gallery-item"><img
+              src="https://images.pexels.com/photos/3997795/pexels-photo-3997795.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="manicure"></div>
+          <div class="gallery-item"><img
+              src="https://images.pexels.com/photos/3997401/pexels-photo-3997401.jpeg?auto=compress&cs=tinysrgb&w=600"
+              alt="spa treatment"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section id="testimonials" style="background: #050505;">
+      <div class="container">
+        <h2 class="section-title">Client Love</h2>
+        <div class="testimonial-slider fade-up">
+          <div class="testimonial-card active">
+            <p>"Absolutely the best salon experience. The gold facial was divine!"</p>
+            <div class="stars">★★★★★</div>
+            <h4 class="testimonial-name">— Victoria Chen</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>"Luxe haircut transformed my style, and the ambiance is pure class."</p>
+            <div class="stars">★★★★★</div>
+            <h4 class="testimonial-name">— Marcus Wright</h4>
+          </div>
+          <div class="testimonial-card">
+            <p>"From the moment I walked in, I felt like royalty. Truly premium."</p>
+            <div class="stars">★★★★★</div>
+            <h4 class="testimonial-name">— Olivia Hart</h4>
+          </div>
+          <div class="dots" id="dotsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">Our Legacy</h2>
+        <div class="fade-up about-card">
+          <p style="font-size:1.2rem; line-height:1.6;">Founded with a passion for artistry and excellence, Luxe Salon
+            delivers world-class treatments using premium organic products. With over 15 years of experience, our master
+            stylists and estheticians are dedicated to personalized luxury, ensuring every guest leaves radiant and
+            confident.</p>
+          <p style="margin-top: 24px;"><i class="fas fa-award gold"></i> Award-Winning Team &nbsp;|&nbsp; <i
+              class="fas fa-leaf gold"></i> Clean Beauty</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section + Map -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Connect With Us</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap: 40px;">
+          <div class="fade-up">
+            <div style="margin-bottom: 32px;"><i class="fas fa-phone-alt gold"></i> <strong>+1 (212) 555-7890</strong>
+            </div>
+            <div style="margin-bottom: 32px;"><i class="fas fa-envelope gold"></i> <strong>hello@luxesalon.com</strong>
+            </div>
+            <div style="margin-bottom: 32px;"><i class="fas fa-map-marker-alt gold"></i> 440 Park Avenue, New York, NY
+            </div>
+            <form id="contactForm">
+              <input type="text" id="contactName" placeholder="Name" required style="margin-bottom: 16px;">
+              <input type="email" id="contactEmail" placeholder="Email" required style="margin-bottom: 16px;">
+              <textarea id="contactMsg" rows="3" placeholder="Your message..."></textarea>
+              <button type="submit" class="btn-gold" style="margin-top: 20px;">Send Message</button>
+            </form>
+          </div>
+          <div class="map-placeholder fade-up">
+            <iframe
+              src="https://maps.google.com/maps?q=440%20Park%20Avenue%20New%20York&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              height="300" style="width:100%;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h3 style="color:#D4AF37;">LUXE SALON</h3>
+          <p>Where beauty meets prestige</p>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <p>Mon-Fri: 9am – 8pm<br>Sat: 10am – 6pm<br>Sun: Closed</p>
+        </div>
+        <div class="social-icons"><i class="fab fa-instagram"></i><i class="fab fa-facebook-f"></i><i
+            class="fab fa-tiktok"></i><i class="fab fa-pinterest"></i></div>
+      </div>
+      <div class="copyright">© 2025 Luxe Salon — All rights reserved. Elegance defined.</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Overlay -->
+  <div id="lightbox" class="lightbox"><span class="close-lightbox">&times;</span><img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
